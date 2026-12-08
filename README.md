@@ -1,1 +1,22 @@
-IyBKYXNrYXJhbnByZWV0IFNpbmdoCgoqKk1hc3RlcidzIHN0dWRlbnQgaW4gQ29tcHV0ZXIgU2NpZW5jZSDigJQgU29yYm9ubmUgVW5pdmVyc2l0w6ksIFBhcmlzKioKCkkgc3R1ZHkgZGlzdHJpYnV0ZWQgc3lzdGVtcywgb3BlcmF0aW5nIHN5c3RlbXMgYW5kIG5ldHdvcmtzLCBhbmQgSSBsaWtlIGJ1aWxkaW5nIHRoaW5ncyBjbG9zZSB0byB0aGUgbWFjaGluZS4KCiMjIPCfkrsgV2hhdCBJIGJ1aWxkCgotICoqW0NQVV9WaXJ0dWFsXShodHRwczovL2dpdGh1Yi5jb20vU2luZ2gtSmFza2FyYW5wcmVldC9DUFVfVmlydHVhbCkqKiDigJQgYSBtaW5pbWFsIENQVSBzaW11bGF0b3IgaW4gQwotICoqW0F1dG9ub21vdXNfUm9ib3RdKGh0dHBzOi8vZ2l0aHViLmNvbS9TaW5naC1KYXNrYXJhbnByZWV0L0F1dG9ub21vdXNfUm9ib3QpKiog4oCUIGF1dG9ub21vdXMgcm9ib3Qgc3RyYXRlZ3kgaW4gUHl0aG9uCi0gKipbY29tcGV0aXRpdmUtbGV2ZWwtYmFzZWQtZm9yYWdpbmddKGh0dHBzOi8vZ2l0aHViLmNvbS9TaW5naC1KYXNrYXJhbnByZWV0L2NvbXBldGl0aXZlLWxldmVsLWJhc2VkLWZvcmFnaW5nKSoqIOKAlCBjb21wZXRpdGl2ZSBtdWx0aS1hZ2VudCBmb3JhZ2luZyBnYW1lIGluIFB5dGhvbgotICoqW0dhbGVfU2hhcGxlXShodHRwczovL2dpdGh1Yi5jb20vU2luZ2gtSmFza2FyYW5wcmVldC9HYWxlX1NoYXBsZSkqKiDigJQgR2FsZeKAk1NoYXBsZXkgc3RhYmxlIG1hdGNoaW5nIGluIFB5dGhvbgoKIyMg8J+boO+4jyBMYW5ndWFnZXMgJiB0b29scwoKYENgIMK3IGBQeXRob25gIMK3IGBKYXZhYCDCtyBgSmF2YVNjcmlwdGAgwrcgYEhUTUwvQ1NTYCDCtyBgR2l0YAoKIyMg8J+TqyBDb250YWN0CgotIPCfk6cgamFza2FyYW5wcmVldC5zaW5naDIwQGdtYWlsLmNvbQotIPCfkrsgR2l0TGFiOiBodHRwczovL2dpdGxhYi5jb20vU2luZ2gtSmFza2FyYW5wcmVldAotIPCfk4EgT25nb2luZyBwcm9qZWN0czogaHR0cHM6Ly9zdGwuYWxnby1wcm9nLmluZm8vMjEyMzkyOTUK
+# Jaskaranpreet Singh
+
+**Master's student in Computer Science — Sorbonne Université, Paris**
+
+I study distributed systems, operating systems and networks, and I like building things close to the machine.
+
+## What I build
+
+- **CPU_Virtual** — Accomplished a minimal CPU simulator in C, measured by a complete hash table, segmented memory manager and pseudo-assembler parser, by building registers, addressing modes, stack/heap and First/Best/Worst Fit allocation.
+- **Autonomous_Robot** — Accomplished an autonomous robot strategy in Python, measured by a working team robot, by building the strategy code for Pandacraft.
+- **competitive-level-based-foraging** — Accomplished a competitive multi-agent foraging game in Python, measured by a working AI and games system, by building the foraging agents and competition logic.
+- **Gale_Shaple** — Accomplished a Gale-Shapley stable matching implementation in Python, measured by a correct stable matching, by building the matching algorithm from scratch.
+
+## Languages & tools
+
+C · Python · Java · JavaScript · HTML/CSS · Git
+
+## Contact
+
+- jaskaranpreet.singh20@gmail.com
+- GitLab: https://gitlab.com/Singh-Jaskaranpreet
+- Ongoing projects: https://stl.algo-prog.info/21239295
