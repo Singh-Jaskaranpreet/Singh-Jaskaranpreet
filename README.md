@@ -21,7 +21,7 @@ I study distributed systems, operating systems and networks, and I like building
 
 ## Languages & tools
 
-C · Python · Java · JavaScript · HTML/CSS · Git
+C · C++ · Python · Java · JavaScript · HTML/CSS · Git
 
 ## Contact
 
