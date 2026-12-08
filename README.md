@@ -6,18 +6,18 @@ I study distributed systems, operating systems and networks, and I like building
 
 ## What I build
 
-- **CPU_Virtual** — Accomplished a minimal CPU simulator in C, measured by a complete hash table, segmented memory manager and pseudo-assembler parser, by building registers, addressing modes, stack/heap and First/Best/Worst Fit allocation.
-- **Autonomous_Robot** — Accomplished an autonomous robot strategy in Python, measured by a working team robot, by building the strategy code for Pandacraft.
-- **competitive-level-based-foraging** — Accomplished a competitive multi-agent foraging game in Python, measured by a working AI and games system, by building the foraging agents and competition logic.
-- **Gale_Shaple** — Accomplished a Gale-Shapley stable matching implementation in Python, measured by a correct stable matching, by building the matching algorithm from scratch.
-- **OpsCI** — Accomplished a web project in JavaScript, measured by a working project mirrored from GitLab, by building its interface and structure.
-- **MotCroise** — Accomplished a crossword solver in Java, measured by a working solver, by building the solving logic and word search.
-- **Expressions-arithmetiques** — Accomplished an arithmetic expression simplifier in Java, measured by a working simplifier, by building the expression parser and simplification rules.
-- **MultiSet** — Accomplished a multi-set implementation in Java, measured by a working data structure, by building its operations and tests.
-- **PinBoard** — Accomplished a graphical editor in Java, measured by a working board interface, by building its drawing and editing tools.
-- **emulator** — Accomplished a micro-emulator in Java, measured by a working emulator, by building its execution and instruction handling.
-- **chiffrement_vigenere** — Accomplished a Vigenere cipher in Python, measured by working encryption and decryption, by building the cipher logic and tests.
-- **chiffrement_mono-alphabetique** — Accomplished a mono-alphabetic cipher in Python, measured by working encryption and decryption, by building the cipher logic and tests.
+- **CPU_Virtual** — Minimal CPU simulator in C: registers, addressing modes, stack and heap, segmented memory, a hash table, First/Best/Worst Fit allocation, and a pseudo-assembler parser.
+- **Autonomous_Robot** — Team robot for Pandacraft in Python, playing on its own with the strategy I wrote for it.
+- **competitive-level-based-foraging** — In Python, a game where several AI agents compete to forage, with the competition logic behind it.
+- **Gale_Shaple** — Gale-Shapley stable matching, implemented from scratch in Python.
+- **OpsCI** — Web project in JavaScript, mirrored from GitLab, with its interface and structure.
+- **MotCroise** — Crossword solver in Java, searching words and filling the grid.
+- **Expressions-arithmetiques** — Tool in Java that parses arithmetic expressions and simplifies them.
+- **MultiSet** — Multi-set data structure in Java, where an element can appear several times, with operations and tests.
+- **PinBoard** — Graphical editor in Java to draw and edit on a board.
+- **emulator** — Micro-emulator in Java, running instructions step by step.
+- **chiffrement_vigenere** — Vigenere cipher in Python, encrypting and decrypting messages, with tests.
+- **chiffrement_mono-alphabetique** — Mono-alphabetic cipher in Python, also for encryption and decryption, with tests.
 
 ## Languages & tools
 
