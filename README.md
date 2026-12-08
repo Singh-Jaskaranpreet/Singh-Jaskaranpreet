@@ -1,4 +1,4 @@
-# Jaskaranpreet Singh
+# SINGH Jaskaranpreet
 
 **Master's Student in Computer Science — Master SAR (Systemes et Applications Repartis), Sorbonne Universite, Paris**
 
